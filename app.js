@@ -2,7 +2,7 @@ import db from "./firebase.js";
 import { collection, addDoc, getDocs,  query, where, doc, updateDoc, deleteDoc } from "firebase/firestore";
 
 //Création de la fonction pour ajouter un apprenant
-/*async function ajouterApprenant(
+async function ajouterApprenant(
   nom,
   prenom,
   age,
@@ -94,10 +94,10 @@ async function afficherApprenants() {
 }
 
 // Afficher tous les apprenants
-await afficherApprenants();*/
+await afficherApprenants();
 
 //La fonction de recherche d'un apprenant par son email
-/*async function rechercherApprenant(email) {
+async function rechercherApprenant(email) {
   try {
     // Requête sur l'email
     const q = query(
@@ -129,11 +129,11 @@ await afficherApprenants();*/
 }
 
 //Appel de la fonction de recherche d'un apprenant par son email
-await rechercherApprenant("moussa@gmail.com"); */
+await rechercherApprenant("moussa@gmail.com"); 
 
 
 //Création de la fonction pour afficher les apprenants par formation
-/*async function afficherApprenantsParFormation(formation) {
+async function afficherApprenantsParFormation(formation) {
   try {
     const q = query(
       collection(db, "apprenant"),
@@ -163,10 +163,10 @@ await rechercherApprenant("moussa@gmail.com"); */
 }
 
 // Exemple d'appel
-await afficherApprenantsParFormation("Développement Web");*/
+await afficherApprenantsParFormation("Développement Web");
 
 //Création de la fonction pour afficher les apprenants de plus de 23 ans
-/*async function afficherApprenantsPlusDe23Ans() {
+async function afficherApprenantsPlusDe23Ans() {
   try {
     const q = query(
       collection(db, "apprenant"),
@@ -196,10 +196,10 @@ await afficherApprenantsParFormation("Développement Web");*/
 }
 
 // Exemple d'appel
-await afficherApprenantsPlusDe23Ans();*/
+await afficherApprenantsPlusDe23Ans();
 
 //Création de la fonction pour modifier les informations d'un apprenant
-/*async function modifierApprenant(
+async function modifierApprenant(
   email,
   nouveauNom,
   nouveauPrenom,
@@ -267,7 +267,7 @@ await modifierApprenant(
   25,
   "76000002",
   "CyberSécurité"
-);*/
+);
 
 //Création de la fonction pour modifier le numéro de téléphone d'un apprenant
 async function modifierTelephone(email, nouveauTelephone) {
